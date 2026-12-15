@@ -1,6 +1,6 @@
 cask "noteone" do
-  version "0.3.0"
-  sha256 "15bb5322ec8e81aacc12a8d2e1379d4d5716080da230e46a88027887c9fd17fe"
+  version "0.3.1"
+  sha256 "19ee7b8e574287dcb39fcce5e63cbf0ff65d056aa016f0707f2106223522b8e6"
 
   url "https://github.com/TobyChain/noteone/releases/download/v#{version}/NoteOne.dmg"
   name "NoteOne"
